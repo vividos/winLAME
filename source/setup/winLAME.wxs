@@ -226,8 +226,8 @@
       </Component>
 
       <Component Id="LibMpg123Library" Guid="*" Directory="INSTALLDIR">
-        <File Id="Mpg123Dll" Name="mpg123.dll" DiskId="1" KeyPath="yes"
-           Source="$(var.OutputDir)mpg123.dll" />
+        <File Id="Mpg1230Dll" Name="mpg123-0.dll" DiskId="1" KeyPath="yes"
+           Source="$(var.OutputDir)mpg123-0.dll" />
       </Component>
 
       <Component Id="TagLibLibrary" Guid="*" Directory="INSTALLDIR">
