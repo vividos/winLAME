@@ -169,6 +169,7 @@ Here's a checklist of what to do before each release:
 
 - Update version number in the following files:
   * version.h
+  * vcpkg.json
   * config.wxi
   * doxygen.cfg
   * source\portable\App\AppInfo\appinfo.ini
