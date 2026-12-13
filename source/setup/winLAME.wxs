@@ -236,8 +236,8 @@
       </Component>
 
       <Component Id="ZlibLibrary" Guid="*" Directory="INSTALLDIR">
-        <File Id="ZDll" Name="z$(var.DebugDllSuffix).dll" DiskId="1" KeyPath="yes"
-           Source="$(var.OutputDir)z$(var.DebugDllSuffix).dll" />
+        <File Id="LibZDll" Name="libz$(var.DebugDllSuffix).dll" DiskId="1" KeyPath="yes"
+           Source="$(var.OutputDir)libz$(var.DebugDllSuffix).dll" />
       </Component>
 
       <Component Id="WinLameHelp" Guid="*" Directory="INSTALLDIR">
