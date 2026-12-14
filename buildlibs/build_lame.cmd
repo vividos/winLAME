@@ -49,10 +49,10 @@ REM update Toolset to v145, in order to use VS2026
 REM powershell -Command "& {(Get-Content vs_libmp3lame.vcxproj) -replace \"v145\",\"v145\" | out-file vs_libmp3lame.vcxproj}"
 REM powershell -Command "& {(Get-Content vs_libmp3lame_dll.vcxproj) -replace \"v145\",\"v145\" | out-file vs_libmp3lame_dll.vcxproj}"
 
-REM vcpkg builds an mpg123.dll, but the libmp3lame projects expect a libmpg123-0.dll; adjust the .def file for that
-copy mpg123\Win32\libmpg123-0.def mpg123\Win32\mpg123.def
-copy mpg123\Win32\libmpg123-0.dll mpg123\Win32\mpg123.dll
-powershell -Command "& {(Get-Content vs_libmpg123_config.props) -replace \"libmpg123-0\",\"mpg123\" | out-file vs_libmpg123_config.props}"
+REM vcpkg builds an mpg123-0.dll, but the libmp3lame projects expect a libmpg123-0.dll; adjust the .def file for that
+copy mpg123\Win32\libmpg123-0.def mpg123\Win32\mpg123-0.def
+copy mpg123\Win32\libmpg123-0.dll mpg123\Win32\mpg123-0.dll
+powershell -Command "& {(Get-Content vs_libmpg123_config.props) -replace \"libmpg123-0\",\"mpg123-0\" | out-file vs_libmpg123_config.props}"
 
 REM compile
 msbuild vs_libmp3lame_dll.vcxproj /m /property:Configuration=Release /property:HaveMpg123=true
